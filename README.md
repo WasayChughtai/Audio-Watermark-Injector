@@ -1,6 +1,6 @@
 # Audio Steganography Studio
 
-A full-stack application for embedding images into audio spectrograms using advanced DSP techniques.
+A full-stack application for embedding images into audio spectrograms! Made with love (and a great usecase)
 
 ![Architecture](https://img.shields.io/badge/Architecture-Client%2FServer-blue)
 ![Frontend](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61DAFB)
@@ -134,10 +134,10 @@ The frontend will be available at: `http://localhost:5173`
    - **Invert**: Toggle for dark images
 
 6. **Use Quick Presets** for common configurations:
-   - 👁️ **Visible**: Maximum clarity (audible)
-   - ⚖️ **Balanced**: Good clarity, subtle sound
-   - 🔇 **Hidden**: High frequencies, nearly inaudible
-   - 🔥 **Maximum**: Extreme clarity
+   -  **Visible**: Maximum clarity (audible)
+   -  **Balanced**: Good clarity, subtle sound
+   -  **Hidden**: High frequencies, nearly inaudible
+   -  **Maximum**: Extreme clarity
 
 7. **Click "Process & Embed"** to send to server
 
